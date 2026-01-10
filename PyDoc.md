@@ -22,3 +22,4 @@ Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:
 `python3 -m pydoc -w MojModul/MojaKlasa`
 
 ## Wynik
+<img width="1000" height="600" alt="Screenshot 2026-01-10 221159" src="https://github.com/user-attachments/assets/4a794f28-be30-422d-8c8d-15745f4259af" />
