@@ -21,4 +21,4 @@ Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:
 
 `python3 -m pydoc -w MojModul/MojaKlasa`
 
-Wynik
+## Wynik
