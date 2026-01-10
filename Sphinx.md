@@ -14,4 +14,4 @@ To narzędzie jest dostępne jako moduł do instalacji z managera pakietów pip 
 `sphinx-build -b html katalogKlas mojaDokumentacja`
 
 ## Wynik
-<img width="1000" height="600" alt="Screenshot 2026-01-10 221618" src="https://github.com/user-attachments/assets/de22a19f-34c5-4e2a-b0e3-35883612ef4d" />
+<img width="800" height="600" alt="Screenshot 2026-01-10 221618" src="https://github.com/user-attachments/assets/de22a19f-34c5-4e2a-b0e3-35883612ef4d" />
